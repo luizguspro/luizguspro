@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://luizgustavosilva.vercel.app"><img src="https://img.shields.io/badge/site-luizgustavosilva.vercel.app-FD701C?style=for-the-badge&labelColor=00123f" alt="Site"></a>
-  <a href="https://www.linkedin.com/in/luiz-gustavo-silva-s/"><img src="https://img.shields.io/badge/LinkedIn-Luiz%20Gustavo%20Silva-002893?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=00123f" alt="LinkedIn"></a>
+  <a href="https://luizgustavosilva.vercel.app"><img src="https://img.shields.io/badge/site-luizgustavosilva.vercel.app-ffffff?style=for-the-badge&labelColor=0a0a0a" alt="Site"></a>
+  <a href="https://www.linkedin.com/in/luiz-gustavo-silva-s/"><img src="https://img.shields.io/badge/LinkedIn-Luiz%20Gustavo%20Silva-1a1a1a?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a" alt="LinkedIn"></a>
 </p>
 
 ### Sobre mim
@@ -41,7 +41,7 @@ fontes espalhadas ──► ingestão ──► regra única por número ──�
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/SQL-00123f?style=flat-square" alt="SQL">
+  <img src="https://img.shields.io/badge/SQL-1a1a1a?style=flat-square" alt="SQL">
   <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery">
   <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark">
   <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud">
