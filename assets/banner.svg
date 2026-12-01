@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Luiz Gustavo Silva · Engenharia de dados, software e estratégia">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00123f"/>
+      <stop offset="1" stop-color="#002893"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#FD701C" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FD701C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
+      .lbl  { font-size: 13px; fill: #ffffff; fill-opacity: 0.62; letter-spacing: 0.04em; }
+      .wire { fill: none; stroke: #ffffff; stroke-opacity: 0.22; stroke-width: 1.5; }
+      .node { fill: #00123f; stroke: #ffffff; stroke-opacity: 0.35; stroke-width: 1.5; }
+      .blink { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .blink { animation: none; } .flow { display: none; } }
+    </style>
+  </defs>
+
+  <rect width="1280" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#grid)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#glow)"/>
+
+  <!-- texto -->
+  <text x="64" y="88" class="mono" font-size="15" fill="#3ddc97">// engenharia de dados · software · estratégia</text>
+  <text x="64" y="150" class="sans" font-size="54" font-weight="700" fill="#ffffff">Luiz Gustavo Silva</text>
+  <text x="64" y="204" class="sans" font-size="27" font-weight="600" fill="#ffffff">Dados que viram decisão.</text>
+  <text x="64" y="242" class="sans" font-size="27" font-weight="600" fill="#FD701C">Software que vira produto.</text>
+  <text x="64" y="292" class="mono" font-size="14" fill="#ffffff" fill-opacity="0.7">B3 · Google · Mars · Claro · V.tal · Locaweb · Governo de SC<tspan class="blink" fill="#FD701C"> ▍</tspan></text>
+
+  <!-- pipeline: fontes -> pipeline -> decisão -->
+  <g transform="translate(790 0)">
+    <path id="w1" class="wire" d="M92 92 C 170 92, 170 170, 238 170"/>
+    <path id="w2" class="wire" d="M92 170 L 238 170"/>
+    <path id="w3" class="wire" d="M92 248 C 170 248, 170 170, 238 170"/>
+    <path id="w4" class="wire" d="M318 170 L 400 170"/>
+
+    <g>
+      <rect class="node" x="12" y="72" width="80" height="40" rx="9"/>
+      <text x="52" y="97" class="mono lbl" text-anchor="middle">APIs</text>
+      <rect class="node" x="12" y="150" width="80" height="40" rx="9"/>
+      <text x="52" y="175" class="mono lbl" text-anchor="middle">ERPs</text>
+      <rect class="node" x="12" y="228" width="80" height="40" rx="9"/>
+      <text x="52" y="253" class="mono lbl" text-anchor="middle">.xlsx</text>
+    </g>
+
+    <rect x="238" y="140" width="80" height="60" rx="12" fill="#FD701C"/>
+    <text x="278" y="167" class="mono" font-size="12" font-weight="700" fill="#00134d" text-anchor="middle">regra</text>
+    <text x="278" y="183" class="mono" font-size="12" font-weight="700" fill="#00134d" text-anchor="middle">única</text>
+
+    <circle cx="430" cy="170" r="34" fill="none" stroke="#3ddc97" stroke-width="2"/>
+    <text x="430" y="175" class="mono" font-size="12" font-weight="700" fill="#3ddc97" text-anchor="middle">decisão</text>
+
+    <g class="flow">
+      <circle r="4" fill="#3ddc97"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#w1"/></animateMotion></circle>
+      <circle r="4" fill="#3ddc97"><animateMotion dur="2.2s" begin="-0.7s" repeatCount="indefinite"><mpath href="#w2"/></animateMotion></circle>
+      <circle r="4" fill="#3ddc97"><animateMotion dur="2.8s" begin="-1.3s" repeatCount="indefinite"><mpath href="#w3"/></animateMotion></circle>
+      <circle r="4" fill="#FD701C"><animateMotion dur="1.2s" repeatCount="indefinite"><mpath href="#w4"/></animateMotion></circle>
+      <circle r="4" fill="#FD701C"><animateMotion dur="1.2s" begin="-0.6s" repeatCount="indefinite"><mpath href="#w4"/></animateMotion></circle>
+    </g>
+  </g>
+</svg>
